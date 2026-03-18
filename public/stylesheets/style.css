@@ -1,0 +1,46 @@
+body {
+  padding: 50px;
+  font:
+    10px "Lucida Grande",
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+h1 {
+  color: #00b7ff;
+  text-align: center;
+}
+
+.identity {
+  display: flex;
+  flex-direction: row-reverse; /* L'image passe à droite */
+  align-items: center; /* Aligne verticalement l'image et le texte */
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 20px;
+  min-height: 150px; /* Donne un peu de hauteur à la carte */
+}
+
+.info {
+  flex: 1; /* Le texte prend tout l'espace disponible */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centre le texte horizontalement dans son bloc */
+  text-align: center; /* Aligne les lignes de texte au milieu */
+  margin-left: 50px;
+}
+
+.info h2 {
+  font-size: 24px; /* Texte en grand */
+  margin: 0;
+  color: #00b7ff;
+}
+
+.avatar {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-right: 50px;
+}

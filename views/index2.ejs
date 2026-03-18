@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Temp</title>
+
+<link rel='stylesheet' href='/stylesheets/style.css' />
+</head>
+
+<body>
+
+<p>Température <%= temp %></p>
+<%
+if(temp < 17){
+%>
+<p>Il fait froid</p>
+<%
+} else if(temp < 25){
+%>
+<p>Il fait super bon</p>
+<%
+} else if(temp < 33){
+  %>
+<p>J'ai soif il faut chaud</p>
+<%
+} else if(temp < 40){
+%>
+<p>C'est la fournaise </p>
+<%
+} else {
+%>
+<p>L'enfer c'est ici !</p>
+<%
+}
+%>
+
+<img src="/images/avatar-1.jpg" />
+
+<script type="text/javascript" src="/javascripts/monscript.js"></script>
+</body>
+</html>
